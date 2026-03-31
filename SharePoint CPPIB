@@ -1,0 +1,63 @@
+⭐ SharePoint Online / Microsoft 365 Governance & Automation — Résumé Bullet Points
+SharePoint Online Governance & Administration
+
+Administered SharePoint Online Admin Center, managing site collections, permissions, external sharing, and compliance configurations across the enterprise.
+Performed full SharePoint permissions audits, identifying security risks, broken inheritance, direct user assignments, unique permissions, and orphaned objects.
+Executed SharePoint cleanup program to align sites with CPP Investments governance and compliance standards.
+Reviewed, analyzed, and corrected Owners, Members, Visitors groups and SharePoint Security Groups across all departmental sites.
+Managed site-level and library-level Full Control structures, ensuring only appropriate Owners groups retained administrative access.
+
+PowerShell Automation & PnP Scripting
+
+Built and maintained PnP PowerShell automation scripts to scan 200+ sites for permissions, external access, sensitivity labels, retention settings, and activity history.
+Automated discovery of:
+
+Direct permissions
+External users
+Expired users
+Library-level unique permissions
+Item-level unique permissions
+Shared link permissions
+Hidden SharePoint libraries
+Metadata compliance violations
+
+
+Developed a tenant-wide script to detect & remove disabled/deactivated AD users from all SharePoint sites, libraries, items, and sharing links.
+Implemented retry-safe, timeout‑safe, and CSOM-enhanced PowerShell scripts for large libraries and Teams-connected sites.
+
+Security, Compliance & Risk Reduction
+
+Identified and remediated external users, public/anonymous links, and unsecure file sharing, reducing risk exposure.
+Validated and enforced Microsoft Purview requirements:
+
+Sensitivity labels
+Retention labels
+Tenant-wide audit configuration
+
+
+Audited and documented compliance gaps for every site, including missing retention labels, missing sensitivity labels, and improper metadata configurations.
+Collaborated with site owners and stakeholders to implement remediation actions and ensure compliance alignment.
+
+Activity Monitoring & Lifecycle Management
+
+Built automated reporting for inactive SharePoint sites, detecting sites with no user file activity for 90+ or 365+ days.
+Analyzed content usage trends using LastItemUserModifiedDate and produced lifecycle recommendations for site cleanup, archival, or migration.
+Improved overall SharePoint content hygiene by helping departments retire unused sites.
+
+SharePoint Permissions & Group Membership Analysis
+
+Conducted detailed audits of all SharePoint Groups, identifying:
+
+Groups with external members
+Empty groups
+Unused groups
+Groups containing nested AAD security groups
+
+
+Expanded and analyzed SharePoint Owners groups to identify real user membership behind administrative rights.
+
+Documentation, Reporting & Cross‑Functional Support
+
+Produced detailed reports for department owners, risk teams, and leadership, summarizing findings, risks, and recommended remediation.
+Created reusable runbooks, scripts, governance documentation, and operational procedures for future cleanup initiatives.
+Supported multiple departments (RA, CI, CFMI, OPS, etc.) with customized SharePoint governance toolsets.
